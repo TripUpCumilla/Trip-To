@@ -1,0 +1,7 @@
+{
+  "name": "Trip Up Cumilla (TUC)",
+  "description": "A premium travel agency management app for organizing tours, managing guest bookings, tracking expenses, and generating financial reports.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
